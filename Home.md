@@ -2,6 +2,7 @@
 
 ## 語言基礎
 * https://kotlinlang.org/
+* [《Kotlin for android developers》中文版翻译](https://wangjiegulu.gitbooks.io/kotlin-for-android-developers-zh/content/)
 * [gitbook : Kotlin 官方参考文档 中文版](https://hltj.gitbooks.io/kotlin-reference-chinese)
 * [codedata: Kotlin Tutorial](http://www.codedata.com.tw/java/michael/#kotlin) -- [張益裕](http://www.codedata.com.tw/java/michael/) 
   * https://github.com/macdidi5/Kotlin-Tutorial
@@ -12,3 +13,5 @@
   * https://github.com/edvin/tornadofx
 * https://github.com/eugenkiss/kotlinfx
 * [JavaFX 8 教程 （中文）](http://code.makery.ch/library/javafx-8-tutorial/zh-cn/)
+
+## Unit Test

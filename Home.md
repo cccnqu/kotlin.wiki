@@ -11,3 +11,4 @@
   * https://github.com/lorenzo-ange/html5-desktop-app
   * https://github.com/edvin/tornadofx
 * https://github.com/eugenkiss/kotlinfx
+* [JavaFX 8 教程 （中文）](http://code.makery.ch/library/javafx-8-tutorial/zh-cn/)

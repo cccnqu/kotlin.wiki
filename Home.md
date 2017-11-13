@@ -2,6 +2,7 @@
 
 ## 語言基礎
 * https://kotlinlang.org/
+  * https://kotlin.link/
 * [《Kotlin for android developers》中文版翻译](https://wangjiegulu.gitbooks.io/kotlin-for-android-developers-zh/content/)
 * [gitbook : Kotlin 官方参考文档 中文版](https://hltj.gitbooks.io/kotlin-reference-chinese)
 * [codedata: Kotlin Tutorial](http://www.codedata.com.tw/java/michael/#kotlin) -- [張益裕](http://www.codedata.com.tw/java/michael/) 

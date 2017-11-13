@@ -2,6 +2,7 @@
 
 ## 語言基礎
 * https://kotlinlang.org/
+  * https://github.com/JetBrains/kotlin
   * https://kotlin.link/
   * 規格 -- https://github.com/Kotlin/KEEP
 * [《Kotlin for android developers》中文版翻译](https://wangjiegulu.gitbooks.io/kotlin-for-android-developers-zh/content/)

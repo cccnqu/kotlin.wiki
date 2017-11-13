@@ -4,3 +4,5 @@
 * [gitbook : Kotlin 官方参考文档 中文版](https://hltj.gitbooks.io/kotlin-reference-chinese)
 * [codedata: Kotlin Tutorial](http://www.codedata.com.tw/java/michael/#kotlin) -- [張益裕](http://www.codedata.com.tw/java/michael/) 
   * https://github.com/macdidi5/Kotlin-Tutorial
+* [Write a lightweight, cross-platform HTML5 desktop app with Kotlin](https://medium.com/@lorenzoangelini/write-a-lightweight-cross-platform-html5-desktop-app-with-kotlin-1033eb708800) (使用tornadofx / javaFx)
+  * https://github.com/lorenzo-ange/html5-desktop-app
